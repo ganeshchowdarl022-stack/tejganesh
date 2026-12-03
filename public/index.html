@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <title>A little something for Kusuma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main>
+    <!-- GATE -->
+    <section id="gate" class="gate screen">
+      <div class="seal">♥</div>
+      <p class="eyebrow">A PRIVATE LITTLE WORLD</p>
+      <h1>Just for <em>Kusuma</em></h1>
+      <p class="sub">A little story, a few memories, and something from my heart.</p>
+      <form id="unlockForm" class="unlock-form">
+        <label for="password">YOUR SECRET NUMBER</label>
+        <div class="password-wrap">
+          <input id="password" type="number" inputmode="numeric" autocomplete="off" placeholder="Enter the secret number" required>
+        </div>
+        <button class="primary" type="submit">UNLOCK THIS LITTLE WORLD <span>→</span></button>
+        <p id="gateMessage" class="message" aria-live="polite"></p>
+      </form>
+      <div class="tiny-note">Made with care, only for you <span>♥</span></div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="story hidden">
+      <header class="topbar">
+        <span class="brand">K <i>♥</i></span>
+        <button id="musicToggle" class="music-toggle" type="button">♫ <span>Play music</span></button>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">A NOTE FROM MY HEART</p>
+        <h1>Dear <em>Kusuma,</em></h1>
+        <p class="hero-copy">Some people make ordinary moments feel a little more beautiful. You are one of those people.</p>
+        <a href="#memories" class="scroll-link">TAKE A LITTLE LOOK <span>↓</span></a>
+      </section>
+      <section class="letter section">
+        <p class="eyebrow">SOMETHING I WANTED TO SAY</p>
+        <div class="letter-card">
+          <div class="letter-mark">“</div>
+          <div class="letter-text">
+            <h2>A little confession</h2>
+            <p>There are things that are difficult to say out loud, so I wanted to put them somewhere you could read them in your own time.</p>
+            <p>I genuinely enjoy the little moments, the conversations, and the way you make a day feel brighter without even trying. I don't know exactly what the future holds, and I don't want to rush or assume anything. I just wanted you to know that you mean something special to me.</p>
+            <p>Thank you for being you, Kusuma. Whatever your answer is, I will respect it. I hope this little surprise makes you smile.</p>
+            <div class="signature">With warmth, <em>Tej</em> <span>♥</span></div>
+          </div>
+          <img class="letter-photo" src="photos/confession.jpeg" alt="Kusuma" onerror="this.remove()">
+        </div>
+      </section>
+
+      <section id="memories" class="memories section">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE GALLERY</p>
+          <h2>Your moments,<br><em>your magic.</em></h2>
+          <p class="muted">A few pictures to make this page feel a little more like you.</p>
+        </div>
+        <div id="gallery" class="gallery">
+          <div class="empty-gallery">
+            <span>♡</span>
+            <p>Your photos will appear here.</p>
+            <small>Put pictures in the <code>photos</code> folder and list them in <code>script.js</code>.</small>
+          </div>
+        </div>
+      </section>
+
+      
+
+      <section class="final section">
+        <div class="final-heart">♥</div>
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2>Kusuma,<br><em>may I tell you something?</em></h2>
+        <p class="final-copy">I have feelings for you, and I would love the chance to get to know you even more. Would you be open to that?</p>
+        <div class="answers">
+          <a id="yesButton" class="primary answer" href="#">I'd like that ♥</a>
+          <button id="laterButton" class="secondary" type="button">I need some time</button>
+        </div>
+        <p id="answerMessage" class="answer-message" aria-live="polite"></p>
+        <p class="respect">No pressure. Your feelings and your answer matter.</p>
+      </section>
+
+      <footer>Made with care <span>♥</span> · just for Kusuma</footer>
+    </section>
+  </main>
+
+  <!-- WELCOME POPUP -->
+  <div id="welcomePopup" class="welcome-popup hidden" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="seal">♥</div>
+      <p class="eyebrow">YOU'RE IN</p>
+      <h2 id="welcomeTitle">I love you Kusuma</h2>
+      <button id="welcomeContinue" class="primary" type="button">COME IN <span>→</span></button>
+    </div>
+  </div>
+
+  <audio id="backgroundMusic" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
